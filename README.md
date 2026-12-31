@@ -9,10 +9,10 @@
 اسکن هوشمند یک‌کلیکی · پاکسازی · افزایش سرعت و FPS بازی · تعمیر ویندوز · درایور · شبکه و DNS · سلامت دیسک · دستیار آفلاین «هومی»
 
 [![وب‌سایت](https://img.shields.io/badge/وب‌سایت-homioptimizer.ghalambartar.com-7c83ff?style=for-the-badge)](https://homioptimizer.ghalambartar.com/)
-[![دانلود](https://img.shields.io/badge/دانلود_رایگان-ویندوز%2010%20و%2011-2ee6d6?style=for-the-badge)](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.1-setup.exe)
+[![دانلود](https://img.shields.io/badge/دانلود_رایگان-ویندوز%2010%20و%2011-2ee6d6?style=for-the-badge)](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.3-setup.exe)
 [![صفحه معرفی](https://img.shields.io/badge/صفحه_معرفی-GitHub%20Pages-4338ca?style=for-the-badge)](https://amir2139.github.io/HomiOptimizer/)
 
-**[🌐 مشاهده‌ی صفحه‌ی معرفی »](https://amir2139.github.io/HomiOptimizer/)** &nbsp;•&nbsp; **[⬇️ دانلود رایگان »](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.1-setup.exe)**
+**[🌐 مشاهده‌ی صفحه‌ی معرفی »](https://amir2139.github.io/HomiOptimizer/)** &nbsp;•&nbsp; **[⬇️ دانلود رایگان »](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.3-setup.exe)**
 
 </div>
 
@@ -21,6 +21,20 @@
 **هومی‌اپتیمایزر (HomiOptimizer)** یک بهینه‌ساز همه‌کاره و سبک برای ویندوز است که همه‌ی کارهای نگهداری سیستم را در یک برنامه‌ی **کاملاً فارسی** و **راست‌به‌چپ** جمع کرده است. با یک کلیک کل سیستم را اسکن می‌کند، مشکلات را با زبان ساده توضیح می‌دهد و برای هرکدام راه‌حل یک‌کلیکی پیشنهاد می‌دهد — همه به‌صورت **آفلاین** و با احترام به حریم خصوصی.
 
 ![داشبورد هومی‌اپتیمایزر](assets/img/shots/dashboard.webp)
+
+## تغییرات نسخهٔ ۰٫۳٫۳
+
+- در جعبه‌ابزار، فونت‌های فارسی و سری B مثل تیتر و نازنین را جست‌وجو و پیش‌نمایش کنید. وزیرمتن، شبنم و صمیم همراه برنامه‌اند.
+- زمان خواب خودکار را در تنظیمات ویندوز تغییر دهید و در صورت نیاز به مقدار اولیه برگردانید. هومی‌یار مسیر تنظیم را نشان می‌دهد.
+- گیر کردن اسکن روی ۵٪ هنگام بررسی میان‌برهای دسکتاپ برطرف شد. مرحلهٔ جاری و خطای هر بخش را هم می‌بینید.
+- مسیر پیش‌فرض دانلود را انتخاب کنید. اعلان تکراری لینک کپی‌شده هنگام افزودن دانلود پنهان می‌شود. افزونهٔ ۱٫۰٫۱ لینک‌های مستقیم صوتی را بهتر تشخیص می‌دهد.
+- چیدمان فارسی جستجوی فایل و نمایش مشخصات رم، مادربرد و کارت شبکه بهبود یافت.
+
+برای نصب دستی، ابتدا کارهای فعال را تمام کنید و از منوی آیکون هومی کنار ساعت «خروج کامل» را بزنید. اگر افزونهٔ مرورگر را دستی نصب کرده‌اید، آن را دوباره بارگذاری کنید.
+
+[دانلود برای ویندوز ۱۰ و ۱۱، نسخهٔ ۶۴ بیتی](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.3-setup.exe)
+
+SHA-256  `79d86a32a45acfe5c2b2fa2f11025c94e095b5250b45a9d602acaca96dbf3454`
 
 ## ✨ امکانات کلیدی
 
@@ -67,7 +81,7 @@
 
 - 🌐 سایت رسمی: **[homioptimizer.ghalambartar.com](https://homioptimizer.ghalambartar.com/)**
 - 📄 صفحه‌ی معرفی (GitHub Pages): **[amir2139.github.io/HomiOptimizer](https://amir2139.github.io/HomiOptimizer/)**
-- ⬇️ دانلود مستقیم: **[HomiOptimizer-0.3.1-setup.exe](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.1-setup.exe)**
+- ⬇️ دانلود مستقیم: **[HomiOptimizer-0.3.3-setup.exe](https://homioptimizer.ghalambartar.com/download/HomiOptimizer-0.3.3-setup.exe)**
 
 ---
 
